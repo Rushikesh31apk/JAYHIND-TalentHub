@@ -1,4 +1,4 @@
-"""Database models for JAYHIND TalentHub.
+"""Database models for JAIHIND TalentHub.
 
 All column types are portable between SQLite (development) and MySQL (production).
 """

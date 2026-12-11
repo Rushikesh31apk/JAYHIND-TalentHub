@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="csrf-token" content="{{ csrf_token() }}">
-  <title>{% block title %}Dashboard{% endblock %} | JAYHIND TalentHub</title>
+  <title>{% block title %}Dashboard{% endblock %} | JAIHIND TalentHub</title>
   <link rel="icon" href="{{ url_for('static', filename='favicon.svg') }}" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -18,7 +18,7 @@
   <aside class="sidebar" id="sidebar" aria-label="Main navigation">
     <a class="brand" href="{{ url_for('main.index') }}">
       <img class="brand-mark" src="{{ url_for('static', filename='images/logo.svg') }}" alt="">
-      <span class="brand-name">Jayhind<span class="hl">Talent</span>Hub<small>{{ current_user.role|replace('college','placement cell')|title }} portal</small></span>
+      <span class="brand-name">Jaihind<span class="hl">Talent</span>Hub<small>{{ current_user.role|replace('college','placement cell')|title }} portal</small></span>
     </a>
     <nav>
       {% for label, icon, endpoint in nav_items %}

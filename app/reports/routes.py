@@ -129,7 +129,7 @@ def _pdf(title, headers, rows):
     styles = getSampleStyleSheet()
     cell = ParagraphStyle("cell", parent=styles["Normal"], fontSize=7.5, leading=9.5)
     head = ParagraphStyle("head", parent=cell, textColor=colors.white, fontName="Helvetica-Bold")
-    story = [Paragraph(f"<b>{current_app.config['COLLEGE_NAME']}</b> - JAYHIND TalentHub", styles["Heading3"]),
+    story = [Paragraph(f"<b>{current_app.config['COLLEGE_NAME']}</b> - JAIHIND TalentHub", styles["Heading3"]),
              Paragraph(f"{title} | Generated on {date.today():%d %b %Y} | {len(rows)} record(s)", styles["Normal"]),
              Spacer(1, 6)]
     data = [[Paragraph(h, head) for h in headers]] + [[Paragraph(str(c), cell) for c in r] for r in rows]

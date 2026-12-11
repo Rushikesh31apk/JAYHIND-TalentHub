@@ -1,4 +1,4 @@
-"""JAYHIND TalentHub application factory."""
+"""JAIHIND TalentHub application factory."""
 import os
 from datetime import date, datetime
 

@@ -1,10 +1,10 @@
-# 🎓 JAYHIND TalentHub ✨
+# 🎓 JAIHIND TalentHub ✨
 
 ### AI-Powered Student Career, Placement & Recruitment Web Application
 
 **"Build Your Profile. Discover Opportunities. Get Hired."**
 
-A complete, modern and responsive **college placement management system** where students build a career profile, generate an AI-assisted resume, get explainable job matches and apply online, while the placement cell and admin manage companies, jobs, interviews, placements and analytics from one dashboard. Built with Flask, SQLite, Bootstrap 5, scikit-learn and Chart.js for **JAYHIND College of Engineering**.
+A complete, modern and responsive **college placement management system** where students build a career profile, generate an AI-assisted resume, get explainable job matches and apply online, while the placement cell and admin manage companies, jobs, interviews, placements and analytics from one dashboard. Built with Flask, SQLite, Bootstrap 5, scikit-learn and Chart.js for **JAIHIND College of Engineering**.
 
 <div align="center">
 
@@ -34,20 +34,20 @@ A complete, modern and responsive **college placement management system** where 
 
 ## 🌟 Overview
 
-**JAYHIND TalentHub** is a full-stack web application with a public landing website and three role-based portals: **Student**, **College / Placement Cell** and **Admin**. It manages the complete student-to-placement lifecycle:
+**JAIHIND TalentHub** is a full-stack web application with a public landing website and three role-based portals: **Student**, **College / Placement Cell** and **Admin**. It manages the complete student-to-placement lifecycle:
 
 ```
 Register → Profile → Skills & Education → Projects & Certificates → AI Resume → Job Discovery
 → AI Job Matching → Eligibility Check → Apply → Shortlist → Interview → Selected / Rejected → Placement Record
 ```
 
-> **JAYHIND TalentHub brings Student Profiles, AI-Assisted Resume Generation, Intelligent Job Matching, Recruitment Management, Application Tracking and College Placement Analytics into one centralized platform.**
+> **JAIHIND TalentHub brings Student Profiles, AI-Assisted Resume Generation, Intelligent Job Matching, Recruitment Management, Application Tracking and College Placement Analytics into one centralized platform.**
 
 ### 🎯 Mission
 
 To replace scattered spreadsheets, WhatsApp groups and paper forms with one transparent platform where every student sees why a job suits them and every placement officer sees the whole pipeline at a glance.
 
-### 🏆 Why JAYHIND TalentHub?
+### 🏆 Why JAIHIND TalentHub?
 
 - ✅ **Real, working system**: every dashboard number is a database query and every button performs an action
 - ✅ **Explainable AI**: match scores come from a visible formula (TF-IDF + skill overlap), never a random percentage
@@ -136,7 +136,7 @@ To replace scattered spreadsheets, WhatsApp groups and paper forms with one tran
 | **Hero** | "Build Your Profile. Discover Opportunities. Get Hired." with live platform statistics |
 | **Features** | AI Resume Builder, Smart Job Matching, Placement Tracking, Career Profile, Recruitment Management, Analytics |
 | **How It Works** | Student, Placement Cell and Company journeys |
-| **About** | About JAYHIND College of Engineering |
+| **About** | About JAIHIND College of Engineering |
 | **Public Jobs** | Open jobs visible to everyone, apply after login |
 | **FAQ & Contact** | Common questions and a contact form that notifies the placement cell |
 
@@ -197,8 +197,8 @@ Student, Placement, Application, Company Hiring, Department Placement and Job Ap
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/yourusername/jayhind-talenthub.git
-cd jayhind-talenthub
+git clone https://github.com/yourusername/JAIHIND-talenthub.git
+cd JAIHIND-talenthub
 
 # 2. Create a virtual environment
 python -m venv venv
@@ -370,8 +370,8 @@ How it works: detect the weak verb → find the application domain from a keywor
 
 ```bash
 pip install PyMySQL
-# create an empty utf8mb4 database named jayhind_talenthub in phpMyAdmin, then in .env:
-DATABASE_URL=mysql+pymysql://root:@localhost:3306/jayhind_talenthub?charset=utf8mb4
+# create an empty utf8mb4 database named JAIHIND_talenthub in phpMyAdmin, then in .env:
+DATABASE_URL=mysql+pymysql://root:@localhost:3306/JAIHIND_talenthub?charset=utf8mb4
 python seed.py
 ```
 
@@ -382,7 +382,7 @@ Schema changes later: `flask --app run db migrate -m "message"` then `flask --ap
 ## 📁 Project Structure
 
 ```
-jayhind-talenthub/
+JAIHIND-talenthub/
 │
 ├── run.py                       # Start the app
 ├── seed.py                      # Create database + demo data
@@ -495,8 +495,8 @@ MIT License: free to use, modify and distribute.
 
 Made by **Rushikesh Narawade** with lots of chai ☕
 
-© 2026 JAYHIND TalentHub. All rights reserved.
+© 2026 JAIHIND TalentHub. All rights reserved.
 
-[Back to Top ↑](#-jayhind-talenthub-)
+[Back to Top ↑](#-JAIHIND-talenthub-)
 
 </div>

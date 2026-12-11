@@ -20,7 +20,7 @@ def test_full_placement_workflow(client, app):
     assert client.post("/student/profile/personal", data={"phone": "9123456780", "city": "Pune", "gender": "Male",
                                                          "dob": "2004-04-04", "backlogs": 0,
                                                          "github": "https://github.com/test"}).status_code == 302
-    client.post("/student/profile/education", data={"level": "graduation", "college": "JAYHIND College of Engineering",
+    client.post("/student/profile/education", data={"level": "graduation", "college": "JAIHIND College of Engineering",
                                                     "cgpa": 8.2, "passing_year": date.today().year + 1})
     client.post("/student/profile/education", data={"level": "12th", "college": "ABC Junior College", "percentage": 78,
                                                     "passing_year": 2023})

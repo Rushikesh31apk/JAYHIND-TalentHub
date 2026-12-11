@@ -84,7 +84,7 @@ def register():
         db.session.add(user)
         db.session.flush()
         student.refresh_completion()
-        notify(user.id, "Welcome to JAYHIND TalentHub",
+        notify(user.id, "Welcome to JAIHIND TalentHub",
                f"Your profile is {student.completion}% complete. Complete it to get better job matches.",
                url_for("student.profile"), "warning")
         log_action("auth.register", "Student", student.id, student.roll_number, user_id=user.id)

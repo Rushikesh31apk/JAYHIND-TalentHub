@@ -61,7 +61,7 @@ class Config:
 
     # App
     ITEMS_PER_PAGE = 10
-    COLLEGE_NAME = "JAYHIND College of Engineering"
+    COLLEGE_NAME = "JAIHIND College of Engineering"
     COLLEGE_ADDRESS = "Kuran, Narayangaon, Tal-Junnar, Dist-Pune, Maharashtra 410504"
     COLLEGE_PHONE = "02132-242027"
     COLLEGE_WEBSITE = "https://jaihind.edu.in/jcoe/"

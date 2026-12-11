@@ -20,7 +20,7 @@ from app.utils import default_academic_year, set_setting
 
 DEMO = {"student": ("student@talenthub.demo", "Student@123"), "college": ("placement@talenthub.demo", "College@123"),
         "admin": ("admin@talenthub.demo", "Admin@123")}
-COLLEGE = "JAYHIND College of Engineering"
+COLLEGE = "JAIHIND College of Engineering"
 SPPU = "Savitribai Phule Pune University"
 
 DEPARTMENTS = [("COMP", "Computer Engineering"), ("AIDS", "Artificial Intelligence & Data Science"),

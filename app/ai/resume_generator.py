@@ -183,7 +183,7 @@ def _format_education(edu: dict) -> dict:
             "department": edu.get("department") or "", "year": edu.get("passing_year") or "", "score": score}
 
 
-def generate_resume_content(student: dict, college_name: str = "JAYHIND College of Engineering") -> dict:
+def generate_resume_content(student: dict, college_name: str = "JAIHIND College of Engineering") -> dict:
     """Build the full resume dictionary from a student context (see ai/context.py)."""
     pref = student.get("preferences") or {}
     role = pref.get("preferred_role") or "Software Engineer"
